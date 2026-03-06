@@ -116,25 +116,29 @@ class _OrderCard extends StatelessWidget {
                         textAlign: TextAlign.right,
                       ),
                       const SizedBox(height: 8),
-                      Row(
-                        mainAxisAlignment: MainAxisAlignment.end,
-                        children: [
-                          const Icon(
-                            Icons.access_time_rounded,
-                            size: 16,
-                            color: Color(0xFF7D7D7D),
-                          ),
-                          const SizedBox(width: 6),
-                          Text(
-                            model.dateTimeLabel,
-                            style: const TextStyle(
-                              color: Color(0xFF9A9A9A),
-                              fontSize: 12,
-                              fontWeight: FontWeight.w600,
+                      Align(
+                        alignment: Alignment.centerRight,
+                        child: Row(
+                          mainAxisSize: MainAxisSize.min,
+                          textDirection: TextDirection.rtl,
+                          children: [
+                            const Icon(
+                              Icons.access_time_rounded,
+                              size: 16,
+                              color: Color(0xFF7D7D7D),
                             ),
-                            textAlign: TextAlign.right,
-                          ),
-                        ],
+                            const SizedBox(width: 6),
+                            Text(
+                              model.dateTimeLabel,
+                              style: const TextStyle(
+                                color: Color(0xFF9A9A9A),
+                                fontSize: 12,
+                                fontWeight: FontWeight.w600,
+                              ),
+                              textAlign: TextAlign.right,
+                            ),
+                          ],
+                        ),
                       ),
                     ],
                   ),
