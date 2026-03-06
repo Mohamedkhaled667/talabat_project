@@ -153,3 +153,4 @@ static ProductDetailsState _initialState({
   - المجموعات المتعددة تبدأ بدون أي خيار مختار (مجموعات فارغة).
 
 بهذا الشكل يكون عندك في الـ README شرح عربي واضح لكيف يشتغل `ProductDetailsBloc` مع الكمية والاختيارات في شاشة تفاصيل المنتج.
+# talabat_project
